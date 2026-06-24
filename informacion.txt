@@ -1,0 +1,8 @@
+Objetivo del proyecto: Terminar el trabajo
+Publico al que va dirigido: Al maestro
+Tres caracteristicas principales: 
+Eficiente
+Optimo
+Escalable
+:wq
+
